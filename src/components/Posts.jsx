@@ -1,0 +1,13 @@
+import React, { use } from 'react';
+
+const Posts = ({ postsPromise }) => {
+    const posts = use(postsPromise);
+    console.log("posts in posts component", posts);
+  return (
+    <div>
+        <h2>Posts: {posts.length}</h2>
+    </div>
+  );
+};
+
+export default Posts;
